@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riya Sharma · Data Analyst</title>
+<meta name="description" content="Riya Sharma, Data Analyst in Bengaluru. I build Power BI dashboards and SQL reports for finance and operations teams.">
+<style>
+  :root{--ink:#14202e;--muted:#5b6777;--line:#e3e8ef;--bg:#f7f9fc;--card:#fff;--accent:#2563eb;--accent-soft:#eaf1fe}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 20px 64px}
+  header h1{font-size:40px;line-height:1.15;margin:0 0 6px}
+  .role{font-size:20px;color:var(--accent);font-weight:600;margin:0 0 12px}
+  .proof{font-size:18px;color:var(--muted);margin:0 0 22px;max-width:640px}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+  .btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+  section{margin-top:48px}
+  h2{font-size:22px;margin:0 0 16px}
+  .project{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+  .project h3{margin:0 0 6px;font-size:19px}
+  .problem{color:var(--muted);margin:0 0 10px}
+  .result{background:var(--accent-soft);border-radius:8px;padding:8px 12px;margin:0 0 12px;font-weight:600}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+  .tag{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+  .links a{margin-right:14px;color:var(--accent);font-weight:600;text-decoration:none}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .skillbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .skillbox b{display:block;margin-bottom:4px}
+  .job{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:10px 0}
+  .job span{color:var(--muted);white-space:nowrap}
+  footer{margin-top:56px;color:var(--muted);font-size:14px}
+  @media(max-width:600px){header h1{font-size:32px}.job{flex-direction:column;gap:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Riya Sharma</h1>
+    <p class="role">Data Analyst · Bengaluru</p>
+    <p class="proof">I build Power BI dashboards and SQL reports that finance and operations teams use every day. I cut a daily payments failure report from 3 hours of manual work to a 5-minute refresh.</p>
+    <div class="btns">
+      <a class="btn pri" href="Riya_Sharma_Data_Analyst.pdf">Resume</a>
+      <a class="btn" href="https://github.com/riyasharma-data">GitHub</a>
+      <a class="btn" href="mailto:riya.sharma.demo@example.com">Email me</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Featured projects</h2>
+
+    <div class="project">
+      <h3>Payments Dashboard</h3>
+      <p class="problem">Payment teams need to see where transactions fail and how long settlements take. This dashboard shows both on one page.</p>
+      <p class="result">Tracks success rate, failure reasons and settlement delay by bank and hour across 1.2 million UPI and card transactions (public sample dataset). Incremental refresh fixed the slow refresh.</p>
+      <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Incremental refresh</span></div>
+      <div class="links"><a href="https://github.com/riyasharma-data/payments-health-dashboard">Code</a></div>
+    </div>
+
+    <div class="project">
+      <h3>Customer Churn Analysis</h3>
+      <p class="problem">Which customers cancel, and what warns us early? I compared churn across segments for a subscription business.</p>
+      <p class="result">Overall churn was 18%. Customers with 2 or more support tickets in their first month were 3 times more likely to cancel (50,000 customers, public dataset).</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">SQL</span></div>
+      <div class="links"><a href="https://github.com/riyasharma-data/customer-churn-analysis">Code</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skillbox"><b>Languages</b>SQL (MySQL), Python (pandas, Matplotlib), DAX</div>
+      <div class="skillbox"><b>BI and reporting</b>Power BI, Power Query, Excel</div>
+      <div class="skillbox"><b>Data work</b>Data cleaning, data validation, dashboard design, stakeholder reporting</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="job"><div><b>Data Analyst</b>, Nimbus Retail: 5 Power BI dashboards used by about 20 finance and operations colleagues. Added validation checks after finding duplicate transactions that overstated revenue by about 2%.</div><span>Jan 2025 to Present</span></div>
+    <div class="job"><div><b>Data Analyst Intern</b>, Nimbus Retail: Excel reports and data quality checks.</div><span>Jul 2024 to Dec 2024</span></div>
+  </section>
+
+  <section>
+    <h2>Let's talk</h2>
+    <p>I'm looking for Data Analyst, Business Analyst and Analytics Engineer roles in Bengaluru, Hyderabad and Pune, hybrid or remote. The fastest way to reach me is <a href="mailto:riya.sharma.demo@example.com">riya.sharma.demo@example.com</a>.</p>
+  </section>
+
+  <footer>© 2026 Riya Sharma</footer>
+</div>
+</body>
+</html>
